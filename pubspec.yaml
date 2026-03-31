@@ -1,0 +1,65 @@
+name: myservice_app
+description: A MyService app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+  # UI Icons
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  google_sign_in: ^6.1.5
+  # ⚡ HIGHLY RECOMMENDED - Dramatically improves image performance
+  # Adds disk caching, memory caching, and placeholder support
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.10+1
+
+  # Optional but recommended for production apps:
+
+  # Smooth page transitions and animations
+  # animations: ^2.0.11
+
+  # Better state management (if you need it later)
+  # provider: ^6.1.1
+
+  # Smooth page indicators for carousels
+  # smooth_page_indicator: ^1.1.0
+
+  # For optimized SVG rendering (if you use SVGs)
+  # flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0  # Updated to latest version
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: BeVietnamPro
+      fonts:
+        - asset: assets/fonts/BeVietnamPro-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BeVietnamPro-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/BeVietnamPro-Bold.ttf
+          weight: 700
+
+    - family: AlbertSans
+      fonts:
+        - asset: assets/fonts/AlbertSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/AlbertSans-Bold.ttf
+          weight: 700
